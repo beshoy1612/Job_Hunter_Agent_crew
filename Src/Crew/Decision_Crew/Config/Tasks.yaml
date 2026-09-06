@@ -1,0 +1,171 @@
+job_matching_task:
+  description: >
+    Evaluate every discovered job against the candidate profile.
+
+    ====================
+    CANDIDATE PROFILE
+    ====================
+
+    {candidate_profile}
+
+
+    ====================
+    DISCOVERED JOBS
+    ====================
+
+    {jobs}
+
+
+    ====================
+    SCORING CRITERIA
+    ====================
+
+    Technical Skills: {technical_skills_weight}%
+    Experience Level: {experience_level_weight}%
+    Job Responsibilities: {job_responsibilities_weight}%
+    Career Relevance: {career_relevance_weight}%
+    Location / Work Mode: {location_work_mode_weight}%
+
+
+    ====================
+    EVALUATION PROCESS
+    ====================
+
+    Evaluate every job independently.
+
+    For each job:
+
+    1. Evaluate Technical Skills.
+
+       Compare the candidate's explicitly stated programming languages,
+       frameworks, technologies, tools, and technical skills against the
+       technologies and requirements mentioned in the job.
+
+       Technical Skills weight:
+       {technical_skills_weight}%
+
+
+    2. Evaluate Experience Level.
+
+       Compare the candidate's actual experience level with the experience
+       level required by the job.
+
+       Consider whether the position is an internship, entry-level,
+       junior, mid-level, senior, or another level.
+
+       Experience Level weight:
+       {experience_level_weight}%
+
+
+    3. Evaluate Job Responsibilities.
+
+       Compare the responsibilities and activities described in the job
+       with the candidate's demonstrated experience and capabilities.
+
+       Do not assume experience that is not explicitly present.
+
+       Job Responsibilities weight:
+       {job_responsibilities_weight}%
+
+
+    4. Evaluate Career Relevance.
+
+       Determine how relevant the position is to the candidate's current
+       skills, background, and career direction.
+
+       Career Relevance weight:
+       {career_relevance_weight}%
+
+
+    5. Evaluate Location / Work Mode.
+
+       Compare the job location and work mode with the candidate profile
+       when this information is available.
+
+       If the information is missing, do not invent it.
+
+       Location / Work Mode weight:
+       {location_work_mode_weight}%
+
+
+    ====================
+    FINAL SCORE
+    ====================
+
+    Calculate a final job fit score from 0 to 100 using the provided
+    weights.
+
+    The final score must be based on evidence from the candidate profile
+    and job information.
+
+    The discovery-stage relevance_score is NOT the final job fit score.
+    It may only be used as supporting information.
+
+
+    ====================
+    MATCH ANALYSIS
+    ====================
+
+    For every job identify:
+
+    - Matching skills
+    - Missing skills
+    - Strengths
+    - Concerns
+    - Final match score
+    - Recommendation
+    - Short explanation
+
+
+    The recommendation must be exactly one of:
+
+    Strong Match
+    Good Match
+    Partial Match
+    Weak Match
+    Not Recommended
+
+
+    Never invent candidate skills, experience, technologies, education,
+    qualifications, or job requirements.
+
+    Analyze every provided job and return a result for each one.
+
+  expected_output: >
+    A structured list of JobFitResult objects, with one result for every
+    discovered job.
+
+  agent: job_matcher
+
+
+notification_task:
+  description: >
+    Receive the job matching results from the previous Job Matching Task.
+
+    For every job:
+
+    1. Check the match_score.
+    2. Check the recommendation.
+    3. Only select jobs where:
+       - match_score >= {score}
+       - recommendation == {recommendation}
+
+    Ignore all other jobs.
+
+    For every selected job, create a concise Telegram notification.
+
+    After preparing the notifications, use the
+    telegram_notification_tool to send each selected job
+    to the user's Telegram account.
+
+    Do not finish the task without sending the selected
+    notifications using the Telegram tool.
+
+    Use only information provided by the Job Matcher.
+    Never invent or modify job information.
+
+  expected_output: >
+    A structured NotificationOutput containing all selected jobs
+    after sending their notifications.
+
+  agent: notification_agent

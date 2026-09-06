@@ -74,3 +74,35 @@ class ScrapedJob(BaseModel):
 
 class JobScraperOutput(BaseModel):
     jobs: List[ScrapedJob] = Field(default_factory=list, description="All verified job opportunities that passed the relevance threshold.")
+
+
+
+class JobFitResult(BaseModel):
+    title: str
+    company: str
+    match_score: float = Field(..., ge=0, le=100)
+    recommendation: str
+    matching_skills: List[str]
+    missing_skills: List[str]
+    reason: str
+    application_url: str
+
+
+class JobFitOutput(BaseModel):
+    results: List[JobFitResult]
+
+
+
+class JobNotification(BaseModel):
+    job_title: str
+    company: str
+    match_score: float
+    matching_skills: List[str]
+    reason: str
+    application_url: str
+
+
+class NotificationOutput(BaseModel):
+    notifications: List[JobNotification] = Field(
+        default_factory=list
+    )   

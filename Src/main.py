@@ -1,6 +1,7 @@
 from pypdf import PdfReader
 from Crew.Discovery_Crew import Discovery_crew
-
+from Crew.Decision_Crew import Decision_Crew
+import json
 def extract_cv_text(pdf_path: str) -> str:
     reader = PdfReader(pdf_path)
 
@@ -20,15 +21,37 @@ def run():
         "github_link": "https://github.com/beshoy1612",
         "linkedin_link": "https://www.linkedin.com/in/beshoy-karam/",
         "websites":["https://www.linkedin.com/jobs","https://wuzzuf.net"],
-        "relevance_threshold":0.8,
-        "max_job_age_days": 30
+        "relevance_threshold":0.7,
+        "max_job_age_days": 90
     }
 
     result = Discovery_crew().crew().kickoff(inputs=inputs)
     print(result)
 
+def run_decision():
+    with open("output/profile_analysis.json", "r", encoding="utf-8") as f:
+        candidate_profile = json.load(f)
+
+    with open("output/search_job_output.json", "r", encoding="utf-8") as f:
+        jobs = json.load(f)
+
+    inputs = {
+        "candidate_profile": candidate_profile,
+        "jobs": jobs,
+        "score":80,
+        "recommendation":"Good Match",
+        "technical_skills_weight": 80,
+        "experience_level_weight": 70,
+        "job_responsibilities_weight": 70,
+        "career_relevance_weight": 70,
+        "location_work_mode_weight": 5
+    }
+    result = Decision_Crew().crew().kickoff(inputs=inputs)
+    print(result)
+
 
 if __name__ == "__main__":
-    run()
+    # run()
+    run_decision()
 
     #"https://eg.indeed.com","https://www.glassdoor.com","https://forasna.com","https://www.akhtaboot.com","https://www.tanqeeb.com","https://www.gulftalent.com","https://www.jobzella.com" ,,"https://remoteok.com","https://weworkremotely.com"

@@ -1,26 +1,15 @@
 {
-  "professional_summary": "Aspiring Software Engineer with hands-on experience in AI/ML, Cloud Technologies, and Competitive Programming, currently pursuing a Bachelor of Computer Science at Ain Shams University (2023–2027). Seeking internship opportunities to apply technical skills in building scalable AI solutions.",
+  "professional_summary": "Aspiring Software Engineer and 3rd-year Computer Science student at Ain Shams University with hands-on experience in AI/ML, cloud technologies, and competitive programming. Strong background in C++, Java, and Python, complemented by practical experience through internships and training programs such as DEPI and NTI. Demonstrated problem-solving capabilities with over 400 problems solved on competitive programming platforms and participation in the ECPC.",
   "technical_skills": [
-    "C++ (OOP)",
-    "Java (OOP)",
-    "Python",
-    "SQL",
-    "Scikit-learn",
-    "NumPy",
-    "Pandas",
-    "Azure ML",
-    "Neural Networks",
+    "Machine Learning & AI",
     "Model Deployment",
-    "Microsoft Azure",
-    "Google Colab",
-    "Git",
+    "Data Preprocessing & Feature Engineering",
+    "Cloud Computing (Microsoft Azure)",
+    "Object-Oriented Programming (OOP)",
+    "Algorithms & Data Structures",
+    "System Programming",
     "Problem Solving",
-    "Algorithms & DS",
-    "Team Collaboration",
-    "Analytical Thinking",
-    "Fast Learner",
-    "Data Preprocessing",
-    "Feature Engineering"
+    "Version Control (Git)"
   ],
   "programming_languages": [
     "C++",
@@ -37,65 +26,69 @@
     "Microsoft Azure",
     "Google Colab",
     "Git",
-    "Jupyter Notebook"
+    "Jupyter Notebook",
+    "CrewAI"
   ],
   "professional_experience": [
-    "DEPI - Digital Egypt Pioneers Initiative (In Progress) Current – 6 Months: AI & Data Science Track - Microsoft ML Engineer Trainee, Cairo, Egypt. Built and deployed ML models on Azure, gaining hands-on experience in cloud AI solutions.",
-    "Summer Training: AI and ML (120 Hours) [National Telecommunication Institute (NTI), Egypt] Jul 2025. Completed intensive program in supervised/unsupervised learning (Regression, SVM, K-means, PCA).",
-    "Software / ML Intern Elevoo, Cairo, Egypt Aug – Sep 2025. Preprocessed datasets, engineered features, and built ML models in collaborative environment."
+    "DEPI - Digital Egypt Pioneers Initiative: AI & Data Science Track - Microsoft ML Engineer Trainee, Cairo, Egypt (Current – 6 Months)",
+    "Software / ML Intern at Elevoo, Cairo, Egypt (Aug – Sep 2025): Preprocessed datasets, engineered features, and built ML models in a collaborative environment.",
+    "Summer Training: AI and ML (120 Hours) at National Telecommunication Institute (NTI), Egypt (Jul 2025): Completed intensive program in supervised/unsupervised learning."
   ],
   "education": [
-    "Bachelor of Computer Science 3rd Year (In Progress), Ain Shams University, Egypt 2023 – 2027"
+    "Bachelor of Computer Science 3rd Year (In Progress), Ain Shams University, Egypt (2023 – 2027)"
   ],
   "projects": [
-    "Mini Operating System [GitHub]: Built functional OS with memory allocation, fault handling mechanisms, and CPU scheduling [C, x86, System Programming].",
-    "Loan Approval Prediction [GitHub]: Loan approval classification (LR, KNN, SVM, DT, RF) using SMOTE [Python, Scikit-learn].",
-    "ML Models From Scratch [GitHub]: KNN, Regression, SVM from scratch.",
-    "Library Management System [GitHub]: Designed Java-based system with OOP principles and data structures [Java].",
-    "Gym Management System [GitHub]: Developed modular C++ system managing members and schedules [C++]."
+    "Mini Operating System [GitHub]: Built functional OS with memory allocation, fault handling mechanisms, and CPU scheduling using C, x86, and System Programming.",
+    "Loan Approval Prediction [GitHub]: Loan approval classification (LR, KNN, SVM, DT, RF) using SMOTE with Python and Scikit-learn.",
+    "ML Models From Scratch [GitHub]: Implemented KNN, Regression, SVM, and Gradient Descent variants from scratch using Python/Jupyter Notebooks.",
+    "Library Management System [GitHub]: Designed Java-based system with OOP principles and data structures.",
+    "Gym Management System [GitHub]: Developed modular C++ system managing members, schedules, and court bookings.",
+    "Elevoo Tasks [GitHub]: Collection of machine learning tasks including student performance prediction, customer segmentation, forest cover type classification, and loan approval prediction.",
+    "Multi-Agent AI Systems (CrewAI) [GitHub]: Built AI agents using CrewAI through real-world AI purchasing systems and job hunter agent crews."
   ],
   "suitable_job_roles": [
-    "Software Engineer Intern",
     "Machine Learning Intern",
-    "AI Engineer Intern",
-    "Junior Machine Learning Engineer",
-    "Junior Python Developer"
+    "Junior AI Engineer",
+    "Software Engineering Intern",
+    "Junior Python Developer",
+    "Cloud AI Trainee"
   ],
-  "experience_level": "Intern",
+  "experience_level": "Intern / Junior",
   "key_strengths": [
-    "Strong foundation in algorithms, data structures, and problem-solving with 400+ problems solved on Codeforces and Vjudge",
-    "Hands-on experience in training and deploying machine learning models on Microsoft Azure",
-    "Practical background in implementing ML models from scratch and utilizing standard data science libraries",
-    "Active participant in competitive programming contests such as ECPC 2024",
-    "Recognized top performer with Huawei HCIA-AI V4.0 Certification"
+    "Strong foundation in algorithms and data structures with 400+ competitive programming problems solved",
+    "Hands-on experience in building and deploying ML models on cloud platforms (Microsoft Azure)",
+    "Active participant in competitive programming (ECPC 2024 Participant)",
+    "Top performer in AI/ML with Huawei HCIA-AI V4.0 Certification (Score: 828/1000)",
+    "Solid understanding of core computer science subjects (Operating Systems, OOP)"
   ],
   "certifications": [
-    "Huawei HCIA-AI V4.0 Certification (Score: 828/1000 - Top performer in AI & ML)",
-    "ECPC 2024 Participant (Egyptian Collegiate Programming Contest)",
-    "NVIDIA Deep Learning Certificate (Completed hands-on labs in Deep Learning)"
+    "Huawei HCIA-AI V4.0 Certification (Score: 828/1000)",
+    "ECPC 2024 Participant Certificate",
+    "NVIDIA Deep Learning Certificate",
+    "AI & Machine Learning Foundations (Sprints)"
   ],
   "github_evidence": [
-    "Repositories validate hands-on work with Python, Jupyter Notebook, C++, Java, and C.",
-    "Evidence of structured ML repositories including 'Elevoo-Tasks', 'Models-From-Scratch', 'summer-training-project-applai-', and 'DEPI-final-project'.",
-    "System programming and software engineering evidence shown in 'Operating-System-Projects' (C), 'gym-padel-mangement-system' (C++), and 'Library-Management-System-OOP' (Java).",
-    "Exploration into AI tooling and RAG systems via 'mini_rag', 'Multi_Model_RAG', 'Job_Hunter_Agent_crew', and 'Multi-Agent-AI-Systems-Crew_ai-'."
+    "Public repositories demonstrate practical coding in Python, C++, Java, C, and Jupyter Notebooks.",
+    "Repositories include fully implemented machine learning models from scratch, operational system projects in C, and multi-agent AI systems using CrewAI.",
+    "Demonstrates active code maintenance and project structuring for tasks ranging from algorithmic system design to data science workflows."
   ],
   "linkedin_evidence": [
-    "LinkedIn profile URL provided (https://www.linkedin.com/in/beshoy-karam/); detailed professional data retrieved via alternative sources was limited by platform constraints, but professional history aligns with CV entries regarding internships and training."
+    "Profile confirms status as a Computer Science student at Ain Shams University with active engagement in tech communities and 3300+ followers.",
+    "Highlights ongoing training at the National Telecommunication Institute (NTI) and practical project implementations such as heart disease prediction and management systems.",
+    "Verifies professional networking and continuous learning orientation."
   ],
   "career_interests": [
     "Artificial Intelligence",
-    "Machine Learning",
-    "Cloud Technologies",
-    "Software Engineering",
-    "Competitive Programming"
+    "Machine Learning Engineering",
+    "Software Development",
+    "Cloud Computing & AI Solutions"
   ],
   "preferred_locations": [
     "Cairo, Egypt",
     "Remote"
   ],
   "skill_gaps": [
-    "Limited formal production-grade software engineering industry experience beyond internships and training programs",
-    "Broad production deployment experience restricted mostly to cloud learning initiatives (Azure ML)"
+    "Limited large-scale production enterprise deployment experience beyond cloud training labs",
+    "Further exposure to modern full-stack web frameworks or DevOps pipelines could enhance software engineering versatility"
   ]
 }

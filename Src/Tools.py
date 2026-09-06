@@ -11,6 +11,8 @@ load_dotenv()
 token = os.getenv("GITHUB_API_KEY")
 search_client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 scrap_client = Client(api_key=os.getenv("ScrapGraphAI_API_KEY"))
+bot_token = os.getenv("TELEGRAM_API_KEY")
+chat_id = os.getenv("CHAT_ID_KEY")
 
 @tool
 def github_profile_tool(username: str) -> dict:
@@ -352,3 +354,38 @@ def scrape_job_Tool(url: str) -> dict:
     )
 
     return result
+
+@tool("telegram_notification_tool")
+def telegram_notification_tool(message: str) -> str:
+    """
+    Send a job notification message to the user's Telegram account.
+    The message should contain the selected job information.
+    """
+
+
+    if not bot_token:
+        return "TELEGRAM_BOT_TOKEN is missing."
+
+    if not chat_id:
+        return "TELEGRAM_CHAT_ID is missing."
+
+    url = f"https://api.telegram.org/bot{bot_token}/sendMessage"
+
+    payload = {
+        "chat_id": chat_id,
+        "text": message
+    }
+
+    try:
+        response = requests.post(
+            url,
+            json=payload,
+            timeout=10
+        )
+
+        response.raise_for_status()
+
+        return "Telegram notification sent successfully."
+
+    except requests.RequestException as e:
+        return f"Failed to send Telegram notification: {str(e)}"
