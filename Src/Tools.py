@@ -14,6 +14,10 @@ scrap_client = Client(api_key=os.getenv("ScrapGraphAI_API_KEY"))
 bot_token = os.getenv("TELEGRAM_API_KEY")
 chat_id = os.getenv("CHAT_ID_KEY")
 
+phone_number_id = os.getenv("WHATSAPP_PHONE_NUMBER_ID")
+access_token = os.getenv("WHATSAPP_ACCESS_TOKEN")
+recipient_phone = os.getenv("WHATSAPP_RECIPIENT_PHONE")
+
 @tool
 def github_profile_tool(username: str) -> dict:
     """
@@ -389,3 +393,44 @@ def telegram_notification_tool(message: str) -> str:
 
     except requests.RequestException as e:
         return f"Failed to send Telegram notification: {str(e)}"
+
+
+
+@tool("whatsapp_notification_tool")
+def whatsapp_notification_tool(message: str) -> str:
+    """
+    Send a WhatsApp text notification to the configured recipient.
+    """
+    url = f"https://graph.facebook.com/v23.0/{phone_number_id}/messages"
+
+    payload = {
+        "messaging_product": "whatsapp",
+        "to": recipient_phone,
+        "type": "text",
+        "text": {
+            "body": message
+        }
+    }
+
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Content-Type": "application/json"
+    }
+
+    try:
+        response = requests.post(
+            url,
+            json=payload,
+            headers=headers,
+            timeout=30
+        )
+
+        if response.ok:
+            return f"""
+            SUCCESS: WhatsApp API accepted the request.
+            Status Code: {response.status_code}
+            Response: {response.text}
+            """
+
+    except requests.RequestException as e:
+        return f"FAILED: {str(e)}"

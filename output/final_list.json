@@ -1,91 +1,121 @@
 {
   "notifications": [
     {
-      "job_title": "AI & Software Engineering Intern (Remote)",
-      "company": "The AI Company",
+      "job_title": "AI Technical Intern",
+      "company_name": "Tamatem Games",
+      "location": "Not Specified",
       "match_score": 90.0,
-      "matching_skills": [
-        "Python",
-        "AI systems",
-        "Intelligent agents",
-        "Automation tools"
-      ],
-      "reason": "An ideal match for a currently enrolled student seeking a remote internship working on AI-driven systems, intelligent agents, and automation tools.",
-      "application_url": "https://eg.linkedin.com/jobs/view/ai-software-engineering-intern-remote-at-the-ai-company-4387091412"
+      "recommendation": "Strong Match",
+      "job_url": "https://www.linkedin.com/jobs/view/4411436997",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
+    },
+    {
+      "job_title": "AI & Software Engineering Intern (Remote)",
+      "company_name": "The AI Company",
+      "location": "Not Specified",
+      "match_score": 92.0,
+      "recommendation": "Strong Match",
+      "job_url": "https://eg.linkedin.com/jobs/view/ai-software-engineering-intern-remote-at-the-ai-company-4387091412",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
     },
     {
       "job_title": "Azure AI Developer - Internship",
-      "company": "NOMAD",
-      "match_score": 92.0,
-      "matching_skills": [
-        "Microsoft Azure",
-        "AI capabilities",
-        "Microsoft ecosystem"
-      ],
-      "reason": "Exceptional match given the candidate's explicit hands-on experience with Microsoft Azure, Azure ML, and cloud AI training.",
-      "application_url": "https://uk.linkedin.com/jobs/view/4351540990"
+      "company_name": "NOMAD",
+      "location": "Not Specified",
+      "match_score": 95.0,
+      "recommendation": "Strong Match",
+      "job_url": "https://uk.linkedin.com/jobs/view/4351540990",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
     },
     {
       "job_title": "AI Engineer Internship(AI Fundamentals & Azure AI Solution) Free Training",
-      "company": "Ai Consulting Services",
+      "company_name": "Ai Consulting Services",
+      "location": "Not Specified",
       "match_score": 90.0,
-      "matching_skills": [
-        "Microsoft Azure",
-        "Machine Learning on Azure",
-        "Scikit-learn",
-        "Pandas"
-      ],
-      "reason": "Strong alignment with Azure AI fundamentals and machine learning principles on Azure.",
-      "application_url": "https://za.linkedin.com/jobs/view/4028292961"
-    },
-    {
-      "job_title": "Azure AI Developer - Internship",
-      "company": "NOMAD",
-      "match_score": 92.0,
-      "matching_skills": [
-        "Microsoft Azure",
-        "AI integration"
-      ],
-      "reason": "Duplicates prior NOMAD listing; strong match for Azure AI capabilities.",
-      "application_url": "https://uk.linkedin.com/jobs/view/4351540990"
+      "recommendation": "Strong Match",
+      "job_url": "https://za.linkedin.com/jobs/view/4028292961",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
     },
     {
       "job_title": "Summer Internship 2026: Java/C++ Software Developer Intern",
-      "company": "STMicroelectronics",
+      "company_name": "STMicroelectronics",
+      "location": "Not Specified",
       "match_score": 90.0,
-      "matching_skills": [
-        "C++",
-        "Java",
-        "Application Programming",
-        "Problem Solving"
-      ],
-      "reason": "An outstanding match for a 2-month summer internship enhancing C++/Java applications, directly aligning with the candidate's strong C++ and Java programming background.",
-      "application_url": "https://tn.linkedin.com/jobs/view/summer-internship-2026-java-c%2B%2B-software-developer-intern-at-stmicroelectronics-4419483022"
+      "recommendation": "Strong Match",
+      "job_url": "https://tn.linkedin.com/jobs/view/summer-internship-2026-java-c%2B%2B-software-developer-intern-at-stmicroelectronics-4419483022",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
     },
     {
       "job_title": "C++ Software Engineering Intern",
-      "company": "Atomica",
-      "match_score": 92.0,
-      "matching_skills": [
-        "C++",
-        "Algorithms & Data Structures",
-        "Object-Oriented Programming",
-        "Fresh Grad / Intern level"
-      ],
-      "reason": "Located in Cairo, seeking C++ development interns in an R&D team building AI and robotics healthcare solutions, perfectly fitting the candidate's C++ and AI interests.",
-      "application_url": "https://wuzzuf.net/internship/Ur90gZRLo4PS-C-Software-Engineering-Intern-Atomica-Cairo-Egypt"
+      "company_name": "Atomica",
+      "location": "Not Specified",
+      "match_score": 90.0,
+      "recommendation": "Strong Match",
+      "job_url": "https://wuzzuf.net/internship/Ur90gZRLo4PS-C-Software-Engineering-Intern-Atomica-Cairo-Egypt",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
     },
     {
       "job_title": "C++ Software Engineer ( Internship)",
-      "company": "3Sixty",
+      "company_name": "3Sixty",
+      "location": "Not Specified",
       "match_score": 90.0,
-      "matching_skills": [
-        "C++",
-        "Object-Oriented Programming",
-        "Algorithms & Data Structures"
-      ],
-      "reason": "Cairo/Giza-based C++ software engineering internship requiring strong C++ and computer science fundamentals, matching the candidate's competitive programming and C++ background.",
-      "application_url": "https://wuzzuf.net/internship/yHFUynmi0JJY-C-Software-Engineer-Internship-360Imaging-Giza-Egypt"
+      "recommendation": "Strong Match",
+      "job_url": "https://wuzzuf.net/internship/yHFUynmi0JJY-C-Software-Engineer-Internship-360Imaging-Giza-Egypt",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
+    },
+    {
+      "job_title": "C++ Software Engineer (Internship)",
+      "company_name": "3Sixty",
+      "location": "Not Specified",
+      "match_score": 90.0,
+      "recommendation": "Strong Match",
+      "job_url": "https://wuzzuf.net/internship/kclUpAPwDdTu-C-Software-Engineer-Internship-360Imaging-Giza-Egypt",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
+    },
+    {
+      "job_title": "AI & Data Science Internship",
+      "company_name": "Refonte Learning",
+      "location": "Not Specified",
+      "match_score": 90.0,
+      "recommendation": "Strong Match",
+      "job_url": "https://www.linkedin.com/jobs/view/4021240436",
+      "delivery_status": {
+        "telegram_sent": true,
+        "email_sent": false,
+        "whatsapp_sent": true
+      }
     }
   ]
 }

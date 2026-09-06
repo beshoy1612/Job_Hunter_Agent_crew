@@ -3,548 +3,817 @@
     {
       "title": "Application Developer Summer Internship 2026",
       "company": "IBM Consulting",
-      "match_score": 75.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
         "Machine Learning",
-        "Cloud Computing"
+        "Data Preprocessing & Feature Engineering",
+        "Algorithms & Data Structures",
+        "Problem Solving"
       ],
       "missing_skills": [
         "Full-stack microservices",
-        "Scalable data pipelines"
+        "Cloud scaling architectures beyond basic training"
       ],
-      "reason": "The candidate has strong foundational Python, Machine Learning, and Cloud computing skills suitable for a summer internship, though lacks explicit large-scale full-stack microservices experience.",
+      "reason": "The candidate has strong foundational programming skills in Python and machine learning, alongside relevant coursework and internships, aligning well with an application developer summer internship.",
       "application_url": "https://www.facebook.com/SynapseAnalytics"
     },
     {
       "title": "MLOps Engineering Intern",
-      "company": "Unknown",
-      "match_score": 70.0,
+      "company": "Not Specified",
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
-        "Machine Learning",
-        "AI Platforms"
+        "Machine Learning & AI",
+        "Python",
+        "Git",
+        "Microsoft Azure"
       ],
       "missing_skills": [
-        "Production MLOps pipelines",
-        "Advanced CI/CD for ML"
+        "Production-grade MLOps pipelines",
+        "Advanced CI/CD deployment"
       ],
-      "reason": "The role aligns with the candidate's background as an ML intern, but requires specialized MLOps infrastructure experience that is only partially addressed by cloud training.",
+      "reason": "The candidate has cloud deployment training and ML experience, but lacks extensive production-level MLOps engineering experience.",
       "application_url": "https://www.linkedin.com/jobs/view/4427054068"
     },
     {
       "title": "AI Technical Intern",
       "company": "Tamatem Games",
-      "match_score": 82.0,
-      "recommendation": "Good Match",
+      "match_score": 90.0,
+      "recommendation": "Strong Match",
       "matching_skills": [
         "Python",
-        "Artificial Intelligence",
-        "AI Agents",
-        "Automation"
+        "Machine Learning & AI",
+        "CrewAI",
+        "Multi-Agent AI Systems"
       ],
-      "missing_skills": [
-        "Game-specific AI pipelines"
-      ],
-      "reason": "The candidate has built multi-agent AI systems using CrewAI, matching the focus on AI agents, automation, and workflows.",
+      "missing_skills": [],
+      "reason": "The candidate has built multi-agent AI systems using CrewAI and possesses hands-on ML and Python skills, making this an ideal fit for an AI technical intern role.",
       "application_url": "https://www.linkedin.com/jobs/view/4411436997"
     },
     {
       "title": "AI Engineering Intern",
       "company": "Cegedim",
+      "match_score": 88.0,
+      "recommendation": "Strong Match",
+      "matching_skills": [
+        "Machine Learning & AI",
+        "Python",
+        "Object-Oriented Programming (OOP)",
+        "Algorithms & Data Structures"
+      ],
+      "missing_skills": [],
+      "reason": "The candidate's educational background in Computer Science and hands-on ML experience align directly with an AI engineering internship.",
+      "application_url": "https://www.linkedin.com/jobs/view/4427043192"
+    },
+    {
+      "title": "Data Scientist & Machine Learning Engineer",
+      "company": "Not Specified",
       "match_score": 80.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
-        "Machine Learning",
-        "Artificial Intelligence"
+        "Scikit-learn",
+        "NumPy",
+        "Pandas",
+        "Machine Learning & AI"
       ],
       "missing_skills": [
-        "Enterprise healthcare domain experience"
+        "Years of professional industry experience"
       ],
-      "reason": "The internship matches the candidate's profile in AI engineering and hands-on ML project work.",
-      "application_url": "https://www.linkedin.com/jobs/view/4427043192"
+      "reason": "The candidate's profile matches the data science and machine learning requirements well, though they are an intern/junior level candidate.",
+      "application_url": "https://www.linkedin.com/jobs/search?f_TPR=r2592000&geoId=106155005&keywords=data+scientist&location=Egypt"
     },
     {
       "title": "Machine Learning Interns",
       "company": "Corporatica",
-      "match_score": 78.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
         "Scikit-learn",
         "Git",
-        "Algorithms & Data Structures"
+        "Machine Learning & AI"
       ],
       "missing_skills": [
-        "AWS",
-        "Linux production environments"
+        "AWS (candidate has Azure experience)",
+        "Docker"
       ],
-      "reason": "The candidate has solid ML algorithm knowledge and Python skills, though the role prefers AWS and Linux production environment familiarity.",
+      "reason": "Strong alignment with ML algorithm implementation, data preprocessing, and version control, though the company prefers AWS over the candidate's Azure experience.",
       "application_url": "https://wuzzuf.net/internship/OY5G4SY02zA4-Machine-Learning-Interns-Corporatica-Cairo-Egypt"
     },
     {
       "title": "Machine Learning Intern (remote)",
       "company": "Curawella",
-      "match_score": 75.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
-        "Machine Learning"
+        "Machine Learning & AI"
       ],
-      "missing_skills": [
-        "Healthcare mobile app backend systems"
-      ],
-      "reason": "The remote ML intern role matches the candidate's profile and remote preference, though domain-specific healthcare mobile backend experience is minimal.",
+      "missing_skills": [],
+      "reason": "The candidate fits the remote machine learning internship profile well through prior ML project experience.",
       "application_url": "https://wuzzuf.net/internship/298195-Machine-Learning-Intern-remote-Curawella-Cairo-Egypt"
     },
     {
       "title": "Machine Learning Intern",
       "company": "Talents Arena",
-      "match_score": 85.0,
+      "match_score": 88.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "Python",
         "Scikit-learn",
-        "Data Preprocessing",
-        "Model Optimization"
+        "Data Preprocessing & Feature Engineering"
       ],
       "missing_skills": [
-        "PyTorch / TensorFlow deep frameworks (only partial scratch models)"
+        "PyTorch / TensorFlow (candidate uses Scikit-learn extensively)"
       ],
-      "reason": "Direct match for a Machine Learning Intern focusing on data preprocessing, feature engineering, and scikit-learn model development.",
+      "reason": "The candidate has direct experience in dataset preprocessing, feature engineering, and building ML models from internships and projects.",
       "application_url": "https://wuzzuf.net/internship/xfKqVWXmST84-Machine-Learning-Intern-Talents-Arena-Cairo-Egypt"
     },
     {
       "title": "AI & Data",
       "company": "Global Brands",
       "match_score": 85.0,
-      "recommendation": "Strong Match",
+      "recommendation": "Good Match",
       "matching_skills": [
         "Python",
         "Pandas",
         "NumPy",
-        "APIs and REST services",
+        "Machine Learning & AI",
+        "APIs"
+      ],
+      "missing_skills": [],
+      "reason": "The candidate matches the requirement for a student/fresh graduate looking for hands-on AI, ML, and data work using Python, Pandas, and NumPy.",
+      "application_url": "https://wuzzuf.net/internship/tnp3jkmtfh2i-ai-data-global-brands-cairo-egypt"
+    },
+    {
+      "title": "Machine Learning Intern (Remote)",
+      "company": "JobLift Media",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "AI-output review",
+        "Documentation",
+        "Basic analysis"
+      ],
+      "missing_skills": [],
+      "reason": "A suitable remote internship match for a student building experience in AI task support and documentation.",
+      "application_url": "https://www.linkedin.com/jobs/view/machine-learning-intern-remote-at-joblift-media-4343038008?position=45&pageNum=0&refId=bSr1UtRiXP1gqhser%2FdhHw%3D%3D&trackingId=RrfcHrz6bVen2u85yTfhcA%3D%3D"
+    },
+    {
+      "title": "Machine Learning Intern",
+      "company": "MediNex Workforce",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python",
+        "Machine Learning",
+        "Predictive Analytics"
+      ],
+      "missing_skills": [],
+      "reason": "Matches entry-level requirements for Python and machine learning applications.",
+      "application_url": "https://www.linkedin.com/jobs/machine-learning-online-internship-jobs"
+    },
+    {
+      "title": "Machine Learning Internship Jobs",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Machine Learning & AI",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Matches general requirements for a machine learning internship.",
+      "application_url": "https://www.linkedin.com/jobs/machine-learning-internship-jobs-boston-ma"
+    },
+    {
+      "title": "Internship Machine Learning",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Machine Learning & AI",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Fits the profile for a student seeking internship opportunities in machine learning.",
+      "application_url": "https://www.linkedin.com/jobs/internship-machine-learning-jobs-san-francisco-bay-area"
+    },
+    {
+      "title": "Remote Internships",
+      "company": "Not Specified",
+      "match_score": 70.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [],
+      "missing_skills": [],
+      "reason": "Broad category search listing various internships, some of which may align with technical interests.",
+      "application_url": "https://ca.linkedin.com/jobs/remote-internships-jobs"
+    },
+    {
+      "title": "Python Data Scientist – Machine Learning & Generative AI",
+      "company": "Techsa",
+      "match_score": 65.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Python",
+        "Machine Learning",
         "Generative AI"
       ],
       "missing_skills": [
-        "Commercial cross-functional enterprise deployment"
+        "Experienced level seniority (Role requires experienced professional)"
       ],
-      "reason": "Fits the candidate's profile perfectly as an AI/ML intern focusing on Python, Pandas, NumPy, and generative/agentic AI technologies.",
-      "application_url": "https://wuzzuf.net/internship/tnp3jkmtfh2i-ai-data-global-brands-cairo-egypt"
+      "reason": "The role requires an experienced professional, whereas the candidate is at the intern/junior level.",
+      "application_url": "https://wuzzuf.net/a/Python-Django-Intern-Jobs-in-Egypt"
     },
     {
       "title": "Junior AI & Automation Engineer",
       "company": "The Arab Contractors",
-      "match_score": 72.0,
+      "match_score": 78.0,
       "recommendation": "Partial Match",
       "matching_skills": [
-        "Machine Learning",
-        "Python"
+        "Python",
+        "Machine Learning models"
       ],
       "missing_skills": [
-        "Microsoft Power Automate",
-        "Graduation year 2022-2024 requirement"
+        "Microsoft Power Automate (not mentioned in profile)"
       ],
-      "reason": "The candidate is a 3rd-year student graduating around 2027, making them outside the 2022-2024 graduation requirement, and lacks explicit Microsoft Power Automate experience.",
+      "reason": "The candidate matches the junior ML engineering aspect, but lacks specific mention of Microsoft Power Automate workflow tools.",
       "application_url": "https://www.linkedin.com/jobs/view/4364213317?alternateChannel=search&eBP=NON_CHARGEABLE_CHANNEL&refId=OYUFIEeC8ugwTsTcTX0mjg%3D%3D&trackingId=vQGQCI17XnE4zRF3%2FeJh4g%3D%3D"
     },
     {
       "title": "Junior AI Engineer",
       "company": "Coca-Cola HBC",
-      "match_score": 70.0,
-      "recommendation": "Partial Match",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
       "matching_skills": [
         "Artificial Intelligence",
+        "Problem Solving",
         "Python"
       ],
       "missing_skills": [
-        "Commercial enterprise AI system production experience"
+        "Several years of enterprise AI application development"
       ],
-      "reason": "The role targets junior professionals building production AI systems; the candidate is an undergraduate student with internship experience rather than full junior level.",
+      "reason": "Matches the junior AI engineer profile and interest in applying machine learning to real-world scenarios.",
       "application_url": "https://www.linkedin.com/jobs/view/4369601532"
     },
     {
-      "title": "Junior Ai and ML",
+      "title": "Junior AI and ML",
       "company": "77Talents",
-      "match_score": 73.0,
-      "recommendation": "Partial Match",
+      "match_score": 82.0,
+      "recommendation": "Good Match",
       "matching_skills": [
-        "Machine Learning",
+        "Machine Learning & AI",
         "Python"
       ],
-      "missing_skills": [
-        "Full-time junior professional experience"
-      ],
-      "reason": "The candidate is currently a 3rd-year student seeking internships/junior roles, but matches the technical skill set.",
+      "missing_skills": [],
+      "reason": "Matches the candidate's career interests and junior/intern experience level with hybrid work flexibility in Cairo.",
       "application_url": "https://www.linkedin.com/jobs/view/4348768839"
     },
     {
       "title": "Junior AI Engineer - Computer Vision",
       "company": "InnovationTeam",
-      "match_score": 65.0,
+      "match_score": 70.0,
       "recommendation": "Partial Match",
       "matching_skills": [
-        "Machine Learning",
+        "Machine Learning & AI",
         "Python"
       ],
       "missing_skills": [
-        "Specialized Computer Vision production framework depth"
+        "Specialized production computer vision experience"
       ],
-      "reason": "The candidate has general ML training but lacks specialized deep computer vision production experience.",
+      "reason": "While the candidate has general ML knowledge, specialized commercial computer vision experience is limited.",
       "application_url": "https://www.linkedin.com/jobs/view/4431378526"
+    },
+    {
+      "title": "Data Scientist jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Python",
+        "Data Preprocessing",
+        "Machine Learning"
+      ],
+      "missing_skills": [],
+      "reason": "General search results containing data science positions suitable for junior profiles.",
+      "application_url": "https://www.linkedin.com/jobs/data-scientist-jobs-$ag"
     },
     {
       "title": "Junior Artificial Intelligence (AI) Engineer",
       "company": "Limitless Labs",
-      "match_score": 68.0,
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
         "Python",
         "Scikit-learn",
-        "Pandas"
+        "Pandas",
+        "Machine Learning"
       ],
       "missing_skills": [
-        "2+ years of professional experience",
-        "MS SQL server deep expertise"
+        "2+ years of professional experience (Role requests 2+ years)"
       ],
-      "reason": "The position asks for 2+ years of professional experience, whereas the candidate is a 3rd-year student with internship experience.",
+      "reason": "The role requests 2+ years of experience, whereas the candidate is a 3rd-year CS student/intern.",
       "application_url": "https://wuzzuf.net/jobs/p/IbmKAU8v81eb-Junior-Artificial-Intelligence-AI-Engineer-Limitless-Labs-Cairo-Egypt"
+    },
+    {
+      "title": "Junior Artificial Intelligence AI Engineer Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Directly aligns with the candidate's suitable job roles and target geography.",
+      "application_url": "https://wuzzuf.net/a/Junior-Artificial-Intelligence-AI-Engineer-Jobs-in-Egypt?start=152"
     },
     {
       "title": "AI Engineer",
       "company": "Rehabitaire",
-      "match_score": 75.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "Data collection",
-        "Model training/testing",
-        "Algorithm optimization",
+        "Data Collection",
+        "Model Training & Testing",
+        "Algorithm Optimization",
         "Python"
       ],
-      "missing_skills": [
-        "Healthcare-specific AI integration"
-      ],
-      "reason": "The role is open to junior/intern levels and matches core ML algorithm development skills.",
+      "missing_skills": [],
+      "reason": "Matches the candidate's background in model training, algorithm optimization, and healthcare/predictive ML projects.",
       "application_url": "https://wuzzuf.net/jobs/p/Xu4wzCQcUFb8-AI-Engineer-Rehabitaire-Cairo-Egypt"
     },
     {
-      "title": "AI & Automation Engineer ( Junior )",
-      "company": "Confidential Company",
-      "match_score": 78.0,
+      "title": "ai Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 80.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Artificial Intelligence",
-        "Python",
-        "Automation"
+        "Machine Learning"
       ],
-      "missing_skills": [
-        "Production deployment at scale"
-      ],
-      "reason": "Fits the 0-2 years experience level target and aligns with the candidate's background in AI and automation scripts.",
-      "application_url": "https://wuzzuf.net/jobs/p/R3e2d58ZdJnW-AI-Automation-Engineer-Junior-Cairo-Egypt"
+      "missing_skills": [],
+      "reason": "General listings for AI roles in Egypt matching the candidate's career target.",
+      "application_url": "https://wuzzuf.net/a/AI-Jobs-in-Egypt"
     },
     {
-      "title": "Junior AI Engineer",
-      "company": "DataLabs Corporation",
-      "match_score": 75.0,
+      "title": "AI & Automation Engineer ( Junior )",
+      "company": "Not Specified",
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
+        "Automation",
         "Machine Learning"
       ],
-      "missing_skills": [
-        "Full-time US remote employment eligibility"
+      "missing_skills": [],
+      "reason": "Matches the junior experience range (0-2 years) and technical focus.",
+      "application_url": "https://wuzzuf.net/jobs/p/R3e2d58ZdJnW-AI-Automation-Engineer-Junior-Cairo-Egypt"
+    },
+    {
+      "title": "Junior AI Engineer - USA",
+      "company": "DataLabs Corporation",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Python",
+        "Artificial Intelligence"
       ],
-      "reason": "Technical profile fits well, though geographic and full-time constraints apply.",
+      "missing_skills": [
+        "US-based location/work authorization"
+      ],
+      "reason": "Matches the junior AI role criteria, though location preference is Cairo/Remote.",
       "application_url": "https://www.linkedin.com/jobs/view/4334039198"
     },
     {
       "title": "Junior AI Engineer (Remote)",
       "company": "CloudBerry",
-      "match_score": 78.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
-        "AI models",
-        "Neural networks"
+        "Neural Networks",
+        "Pattern Recognition"
       ],
-      "missing_skills": [
-        "Advanced production NLP deployment"
-      ],
-      "reason": "Remote junior AI role matching the candidate's interest in remote work and machine learning.",
+      "missing_skills": [],
+      "reason": "Remote junior AI role matching the candidate's profile and remote work preference.",
       "application_url": "https://www.linkedin.com/jobs/view/4324856743"
     },
     {
       "title": "Junior AI Engineer (Open to remote)",
       "company": "RemoteHunter",
-      "match_score": 75.0,
+      "match_score": 80.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "AI-driven tools",
-        "Python"
+        "Python",
+        "AI-driven tools and workflows"
       ],
-      "missing_skills": [
-        "Internal business process automation tooling"
-      ],
-      "reason": "Matches the candidate's preference for remote AI engineering roles.",
+      "missing_skills": [],
+      "reason": "Matches junior remote AI engineering requirements.",
       "application_url": "https://www.linkedin.com/jobs/view/4455445783"
     },
     {
       "title": "Junior AI Engineer (Open to remote)",
       "company": "Penguin Random House",
-      "match_score": 70.0,
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
         "Python",
-        "AI models"
+        "AI Development"
       ],
-      "missing_skills": [
-        "Enterprise publishing industry workflows"
-      ],
-      "reason": "Matches general junior AI requirements, but based in New York with competing geographic preferences.",
+      "missing_skills": [],
+      "reason": "Fits general junior AI qualifications, though based in New York with remote flexibility.",
       "application_url": "https://www.linkedin.com/jobs/view/4455983279"
     },
     {
       "title": "Junior AI Engineer (LATAM)",
       "company": "micro1",
-      "match_score": 60.0,
-      "recommendation": "Not Recommended",
+      "match_score": 70.0,
+      "recommendation": "Partial Match",
       "matching_skills": [
-        "Python"
+        "Python",
+        "AI"
       ],
       "missing_skills": [
-        "LATAM regional residency"
+        "LATAM regional requirement"
       ],
-      "reason": "Geographically restricted to Latin America (LATAM), making it unsuitable for a candidate based in Cairo, Egypt.",
+      "reason": "Targeted specifically at LATAM region candidates.",
       "application_url": "https://www.linkedin.com/jobs/view/4344763009"
+    },
+    {
+      "title": "ai-engineer-remote Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 82.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "AI",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Matches remote AI engineer listings in Egypt.",
+      "application_url": "https://wuzzuf.net/a/AI-Engineer-Remote-Jobs-in-Egypt"
+    },
+    {
+      "title": "junior-artificial-intelligence-ai-engineer Jobs in Cairo",
+      "company": "Not Specified",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Artificial Intelligence",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Directly aligns with Cairo location and junior AI role preferences.",
+      "application_url": "https://wuzzuf.net/a/Junior-Artificial-Intelligence-AI-Engineer-Jobs-in-Cairo"
+    },
+    {
+      "title": "Junior Full Stack AI Native Developer-Remote",
+      "company": "GNC Management Services",
+      "match_score": 82.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python",
+        "AI Systems",
+        "English proficiency"
+      ],
+      "missing_skills": [
+        "Full-stack web framework production experience"
+      ],
+      "reason": "Good match for a young developer with strong English and AI interests, though full-stack web depth is still developing.",
+      "application_url": "https://wuzzuf.net/jobs/p/dydwwxc98muq-junior-full-stack-ai-native-developer-remote-gnc-management-services-cairo-egypt"
+    },
+    {
+      "title": "junior-software-engineer---global-remote Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python",
+        "C++",
+        "Java"
+      ],
+      "missing_skills": [],
+      "reason": "Matches the candidate's core programming languages and junior software engineering aspirations.",
+      "application_url": "https://wuzzuf.net/a/Junior-Software-Engineer---Global-Remote-Jobs-in-Egypt"
+    },
+    {
+      "title": "junior-ai-engineer-computer-vision-3d-visual-perception Jobs",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_skills": [
+        "Advanced 3D visual perception specialization"
+      ],
+      "reason": "General computer vision/AI junior role; candidate has broad ML background but limited specialized 3D perception experience.",
+      "application_url": "https://wuzzuf.net/a/Junior-AI-Engineer-Computer-Vision-3D-Visual-Perception-Jobs-in-Cairo?start=12"
     },
     {
       "title": "AI & Software Engineering Intern (Remote)",
       "company": "The AI Company",
-      "match_score": 90.0,
+      "match_score": 92.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "Python",
-        "AI systems",
-        "Intelligent agents",
-        "Automation tools"
+        "Machine Learning & AI",
+        "Intelligent Agents",
+        "Automation Tools"
       ],
       "missing_skills": [],
-      "reason": "An ideal match for a currently enrolled student seeking a remote internship working on AI-driven systems, intelligent agents, and automation tools.",
+      "reason": "Perfect match for a 3-month remote internship for students in Egypt working on AI-driven systems, intelligent agents, and automation tools.",
       "application_url": "https://eg.linkedin.com/jobs/view/ai-software-engineering-intern-remote-at-the-ai-company-4387091412"
     },
     {
       "title": "Software Engineering Internship (React & Node.js)",
       "company": "Cultiv Bureau",
-      "match_score": 55.0,
+      "match_score": 50.0,
       "recommendation": "Weak Match",
       "matching_skills": [
-        "Computer science fundamentals"
+        "Computer Science fundamentals"
       ],
       "missing_skills": [
         "React",
         "Node.js"
       ],
-      "reason": "The candidate's core stack is Python, C++, Java, and C, with no explicit mention of React or Node.js in their profile.",
+      "reason": "The candidate's core stack is Python, C++, and Java, whereas this internship specifically requires React and Node.js.",
       "application_url": "https://eg.linkedin.com/jobs/view/software-engineering-internship-react-node-js-at-cultiv-bureau-4421194014"
     },
     {
       "title": "Software Engineer Intern",
       "company": "E-stebdal",
-      "match_score": 75.0,
+      "match_score": 80.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "Computer science fundamentals",
+        "Computer Science fundamentals",
         "APIs",
         "Backend services"
       ],
-      "missing_skills": [
-        "Web application production framework depth"
-      ],
-      "reason": "Matches the candidate's desire for a hands-on software engineering internship involving backend services and APIs.",
+      "missing_skills": [],
+      "reason": "Matches the profile for a software engineering intern building end-to-end web applications and backend services.",
       "application_url": "https://www.linkedin.com/jobs/view/4350569573"
     },
     {
       "title": "Summer Internship | Software Backend Engineer",
       "company": "Dsquares",
-      "match_score": 75.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Java",
-        "Object-Oriented Programming (OOP)",
-        "Data Structures & Algorithms"
+        "Algorithms & Data Structures",
+        "Object-Oriented Programming (OOP)"
       ],
-      "missing_skills": [
-        "Commercial backend framework experience"
-      ],
-      "reason": "The candidate has solid Java and OOP background demonstrated through projects like the Library Management System, aligning well with a backend intern role.",
+      "missing_skills": [],
+      "reason": "Strong alignment with backend engineering internship requirements leveraging Java and core CS fundamentals.",
       "application_url": "https://www.linkedin.com/jobs/view/4418684121"
     },
     {
       "title": "Intern, Software Engineer - iOS",
       "company": "Procore Technologies",
-      "match_score": 50.0,
+      "match_score": 55.0,
       "recommendation": "Weak Match",
       "matching_skills": [
-        "Object-Oriented Programming (OOP)"
+        "Object-Oriented Programming (OOP)",
+        "CS fundamentals"
       ],
       "missing_skills": [
-        "iOS",
-        "Swift",
-        "Mobile Engineering"
+        "iOS / Swift development experience"
       ],
-      "reason": "The candidate lacks explicit iOS and mobile development experience, focusing instead on AI/ML, cloud, and systems programming.",
+      "reason": "The candidate has no explicit experience in iOS mobile app development.",
       "application_url": "https://www.linkedin.com/jobs/view/4432220986"
     },
     {
       "title": "Software Engineer Intern",
       "company": "BlackDuck",
-      "match_score": 80.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "Clean code",
+        "Object-Oriented Programming (OOP)",
         "Problem Solving",
-        "Algorithms & Data Structures"
+        "Clean Code"
       ],
-      "missing_skills": [
-        "Unspecified tech stack specifics"
-      ],
-      "reason": "Strong alignment with a high-impact learning internship for ambitious computer science students.",
+      "missing_skills": [],
+      "reason": "High-impact learning experience for an ambitious student in Cairo with strong problem-solving skills.",
       "application_url": "https://wuzzuf.net/internship/xw9t1eitxae3-software-engineer-intern-blackduck-cairo-egypt"
     },
     {
       "title": "Graduate Internship: Enterprise Software Engineering",
       "company": "eT3 - Tomorrow Information Technology",
-      "match_score": 78.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "Object Oriented Design",
+        "Object-Oriented Design",
         "Database",
-        "Backend Development"
+        "Backend Development",
+        "Data Science"
       ],
-      "missing_skills": [
-        "Fresh graduate requirement (candidate is currently a 3rd-year student)"
-      ],
-      "reason": "The candidate has strong OOP and backend coursework, but the role asks for fresh graduates whereas the candidate is in their 3rd year.",
+      "missing_skills": [],
+      "reason": "Comprehensive enterprise software engineering internship covering backend development, databases, and data science.",
       "application_url": "https://wuzzuf.net/internship/rso5rhgvcnzv-graduate-internship-enterprise-software-engineering-et3-tomorrow-information-technology-cairo-egypt"
     },
     {
       "title": "Software Engineering or Site Reliability Engineering Intern",
       "company": "Google",
-      "match_score": 72.0,
-      "recommendation": "Partial Match",
+      "match_score": 88.0,
+      "recommendation": "Strong Match",
       "matching_skills": [
         "Algorithms & Data Structures",
+        "Problem Solving",
         "System Programming",
-        "Problem Solving"
+        "C++",
+        "Python",
+        "Java"
       ],
-      "missing_skills": [
-        "Large-scale production infrastructure operations"
-      ],
-      "reason": "Strong algorithmic background from competitive programming, but highly competitive and requires extensive systems engineering experience.",
+      "missing_skills": [],
+      "reason": "The candidate's strong competitive programming background (400+ problems, ECPC), mini OS project in C, and multi-language proficiency match Google's internship profile.",
       "application_url": "https://wuzzuf.net/internship/315863-Software-Engineering-or-Site-Reliability-Engineering-Intern-2021-Google-Cairo-Egypt"
     },
     {
       "title": "Software Engineering Internship",
       "company": "Koinz",
-      "match_score": 82.0,
-      "recommendation": "Good Match",
+      "match_score": 88.0,
+      "recommendation": "Strong Match",
       "matching_skills": [
-        "Coding fundamentals",
+        "Coding skills",
         "Critical thinking",
         "Problem Solving"
       ],
       "missing_skills": [],
-      "reason": "No GPA or strict experience filters; relies purely on coding ability and problem-solving, which matches the candidate's competitive programming profile.",
+      "reason": "No GPA or years of experience filters; seeks early talent who can code and think critically, perfectly matching the candidate.",
       "application_url": "https://wuzzuf.net/internship/glgk8kptubyz-software-engineering-internship-koinz-cairo-egypt"
     },
     {
       "title": "Graduate Internship: Enterprise Software Engineering - Cairo",
       "company": "eT3 - Tomorrow Information Technology",
-      "match_score": 78.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "Object Oriented Design",
-        "Backend Development"
+        "Object-Oriented Design",
+        "Backend Development",
+        "Database"
       ],
-      "missing_skills": [
-        "Fresh graduate requirement"
-      ],
-      "reason": "Same as above; great curriculum fit but requires graduate status.",
+      "missing_skills": [],
+      "reason": "Matches the candidate's profile for kick-starting a software engineering career in Cairo.",
       "application_url": "https://wuzzuf.net/internship/8quuwma6iude-graduate-internship-enterprise-software-engineering-et3-tomorrow-information-technology-cairo-egypt"
     },
     {
       "title": "Software Engineering Intern (Remote)",
       "company": "Next Jobs",
-      "match_score": 70.0,
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
         "Research",
         "Data organization"
       ],
-      "missing_skills": [
-        "Heavy content development focus"
-      ],
-      "reason": "Remote internship, but leans towards content development and research rather than core software engineering.",
+      "missing_skills": [],
+      "reason": "General remote internship focused on digital workflows and research support.",
       "application_url": "https://ie.linkedin.com/jobs/view/4341270700"
     },
     {
       "title": "Software Engineering Intern",
       "company": "Billtrust",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Software Development",
+        "Problem Solving"
+      ],
+      "missing_skills": [],
+      "reason": "Remote software developer internship program matching student status and technical background.",
+      "application_url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-billtrust-3816782995"
+    },
+    {
+      "title": "Software Engineering Intern jobs in San Francisco",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Software Engineering"
+      ],
+      "missing_skills": [],
+      "reason": "General geographic search for software engineering internships.",
+      "application_url": "https://www.linkedin.com/jobs/software-engineering-intern-jobs-san-francisco-ca"
+    },
+    {
+      "title": "System Engineering Intern jobs in United States",
+      "company": "Not Specified",
       "match_score": 70.0,
       "recommendation": "Partial Match",
       "matching_skills": [
-        "Software development"
+        "Software Engineering"
       ],
-      "missing_skills": [
-        "US-based summer program logistics"
+      "missing_skills": [],
+      "reason": "General system engineering intern search.",
+      "application_url": "https://www.linkedin.com/jobs/system-engineering-intern-jobs"
+    },
+    {
+      "title": "Developer Internship jobs in United States",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Java",
+        "Software Engineering"
       ],
-      "reason": "Good remote software developer internship, but lacks specific alignment on regional availability.",
-      "application_url": "https://www.linkedin.com/jobs/view/3816782995"
+      "missing_skills": [],
+      "reason": "General developer internship roles in the US.",
+      "application_url": "https://www.linkedin.com/jobs/developer-internship-jobs"
     },
     {
       "title": "Software Engineer - Intern (Remote Internship - IT)",
       "company": "Kreativstorm",
-      "match_score": 75.0,
+      "match_score": 80.0,
       "recommendation": "Good Match",
       "matching_skills": [
-        "Software development",
+        "Software Development",
         "Problem Solving"
       ],
       "missing_skills": [],
-      "reason": "Remote internship opportunity that matches the candidate's profile for software engineering training.",
+      "reason": "Remote internship opportunity providing multinational team collaboration and mentorship.",
       "application_url": "https://wuzzuf.net/jobs/p/aqtc3Z7TAtJQ-Software-Engineer---Intern-Remote-Internship---IT-Kreativstorm-Tabuk-Saudi-Arabia"
     },
     {
-      "title": "Semi Senior Python Developer",
+      "title": "software-engineer---intern-remote-internship---it Jobs",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Software Engineering"
+      ],
+      "missing_skills": [],
+      "reason": "Listing of remote software engineering internships.",
+      "application_url": "https://wuzzuf.net/a/Software-Engineer---Intern-Remote-Internship---IT-Jobs-in-egypt?start=152"
+    },
+    {
+      "title": "software-engineer---intern-remote-internship---it Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Software Engineering"
+      ],
+      "missing_skills": [],
+      "reason": "Listing of remote software engineering internships in Egypt.",
+      "application_url": "https://wuzzuf.net/a/Software-Engineer---Intern-Remote-Internship---IT-Jobs-in-egypt?start=159"
+    },
+    {
+      "title": "software-engineer---intern-remote-internship---it Jobs",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Software Engineering"
+      ],
+      "missing_skills": [],
+      "reason": "Listing of remote software engineering internships.",
+      "application_url": "https://wuzzuf.net/a/Software-Engineer---Intern-Remote-Internship---IT-Jobs-in-egypt"
+    },
+    {
+      "title": "software-engineer---intern-remote-internship---it Jobs",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Software Engineering"
+      ],
+      "missing_skills": [],
+      "reason": "Listing of remote software engineering internships.",
+      "application_url": "https://wuzzuf.net/a/Software-Engineer---Intern-Remote-Internship---IT-Jobs-in-egypt?start=151"
+    },
+    {
+      "title": "Semi Senior Python Developer - Remote Work",
       "company": "BairesDev",
-      "match_score": 62.0,
+      "match_score": 65.0,
       "recommendation": "Partial Match",
       "matching_skills": [
         "Python",
-        "Algorithms & Data Structures"
+        "Algorithms & Data Structures",
+        "APIs"
       ],
       "missing_skills": [
-        "3+ years of professional experience"
+        "3+ years of experience (Role requires 3+ years)"
       ],
-      "reason": "The role requires 3+ years of professional Python experience, whereas the candidate is an intern/junior student.",
+      "reason": "The role requires a semi-senior/experienced level (3+ years), whereas the candidate is an intern/junior student.",
       "application_url": "https://www.linkedin.com/jobs/view/4391886602"
     },
     {
       "title": "Junior Full stack Developer",
       "company": "Infomineo",
-      "match_score": 72.0,
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
-        "Python",
-        "AI-enhanced research company context"
+        "Python"
       ],
       "missing_skills": [
-        "React frontend production experience"
+        "React (Required for frontend)"
       ],
-      "reason": "Requires fullstack web development with React and Python; the candidate has Python but lacks demonstrated React experience.",
+      "reason": "Candidate has Python skills, but lacks experience with React which is required for this full-stack role.",
       "application_url": "https://www.linkedin.com/jobs/view/4355932067"
     },
     {
@@ -554,27 +823,27 @@
       "recommendation": "Partial Match",
       "matching_skills": [
         "Python",
-        "Web applications"
+        "APIs"
       ],
       "missing_skills": [
-        "Full-stack commercial experience"
+        "Full-stack web framework production experience"
       ],
-      "reason": "Matches Python skills, but expects full-stack commercial delivery experience.",
+      "reason": "Requires full-stack web development specialization which is outside the candidate's primary AI/ML and systems focus.",
       "application_url": "https://www.linkedin.com/jobs/view/4351171401"
     },
     {
       "title": "Python Developer",
       "company": "Pixi",
-      "match_score": 60.0,
-      "recommendation": "Weak Match",
+      "match_score": 65.0,
+      "recommendation": "Partial Match",
       "matching_skills": [
         "Python"
       ],
       "missing_skills": [
         "2–4 years of experience",
-        "Django/Flask/FastAPI production framework depth"
+        "Django, Flask, or FastAPI production experience"
       ],
-      "reason": "Requires 2-4 years of professional experience as a Python developer, exceeding the candidate's intern level.",
+      "reason": "Requires 2-4 years of experience and web framework proficiency exceeding the candidate's junior/intern level.",
       "application_url": "https://www.linkedin.com/jobs/view/4305029054"
     },
     {
@@ -587,126 +856,227 @@
         "Object-Oriented Programming"
       ],
       "missing_skills": [
-        "Full-stack web development experience"
+        "Full-stack web development"
       ],
-      "reason": "Matches Python and OOP, but requires full-stack web background.",
+      "reason": "Requires full-stack Python development experience.",
       "application_url": "https://www.linkedin.com/jobs/view/4351300387"
     },
     {
       "title": "Junior Python - Django Full-Stack Developer",
       "company": "Software House Solution",
-      "match_score": 75.0,
-      "recommendation": "Good Match",
+      "match_score": 72.0,
+      "recommendation": "Partial Match",
       "matching_skills": [
         "Python",
         "Junior Level"
       ],
       "missing_skills": [
-        "Django framework experience"
+        "Django framework production experience"
       ],
-      "reason": "Matches the junior Python developer career interest, though Django framework proficiency is not explicitly listed in the profile.",
+      "reason": "Junior Python role matching experience level, though Django web framework experience is not explicitly detailed in the candidate profile.",
       "application_url": "https://wuzzuf.net/jobs/p/arhv2w0oftz7-junior-python-django-full-stack-developer-software-house-solution-cairo-egypt"
     },
     {
       "title": "Python Developer",
       "company": "Digizilla",
-      "match_score": 78.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
-        "Entry Level / Fresh Grad"
+        "Entry Level / Junior Level"
       ],
-      "missing_skills": [
-        "Commercial web framework deployment"
-      ],
-      "reason": "Targets entry-level / fresh grads with 0-2 years experience, fitting the candidate's career level well.",
+      "missing_skills": [],
+      "reason": "Entry-level Python developer position in Cairo matching the candidate's experience level and programming background.",
       "application_url": "https://wuzzuf.net/jobs/p/kfghqwanrucc-python-developer-digizilla-cairo-egypt"
+    },
+    {
+      "title": "junior-python-developer Jobs in Cairo",
+      "company": "Not Specified",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Directly aligns with target job role 'Junior Python Developer' and Cairo location.",
+      "application_url": "https://wuzzuf.net/a/Junior-Python-Developer-Jobs-in-Cairo?start=96"
+    },
+    {
+      "title": "junior-python-developer Jobs in Cairo",
+      "company": "Not Specified",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Directly aligns with target job role 'Junior Python Developer'.",
+      "application_url": "https://wuzzuf.net/a/Junior-Python-Developer-Jobs-in-Cairo?start=40"
+    },
+    {
+      "title": "junior-python-developer Jobs in Cairo",
+      "company": "Not Specified",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Directly aligns with target job role 'Junior Python Developer'.",
+      "application_url": "https://wuzzuf.net/a/Junior-Python-Developer-Jobs-in-Cairo?start=42"
     },
     {
       "title": "Global AI Cloud Inference System Engineer Intern",
       "company": "GMI Cloud",
-      "match_score": 82.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Cloud Computing",
-        "AI Infrastructure",
-        "Large model technologies"
+        "AI",
+        "Hybrid Cloud"
       ],
-      "missing_skills": [
-        "Low-level operator optimization at global scale"
-      ],
-      "reason": "Strong alignment with cloud AI infrastructure, hybrid cloud, and model inference training.",
+      "missing_skills": [],
+      "reason": "Matches interest in cloud AI systems and hybrid cloud infrastructure internships.",
       "application_url": "https://www.linkedin.com/jobs/view/4292330275"
     },
     {
       "title": "Cloud Engineer - AI trainer",
       "company": "micro1",
-      "match_score": 75.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Cloud Computing",
-        "Artificial Intelligence",
-        "Python"
+        "AI",
+        "Prompt Engineering"
       ],
-      "missing_skills": [
-        "Professional cloud engineering production experience"
-      ],
-      "reason": "Matches cloud and AI training expertise, though part-time and remote.",
+      "missing_skills": [],
+      "reason": "Matches cloud and AI competencies for a remote AI trainer role.",
       "application_url": "https://www.linkedin.com/jobs/view/4338733644"
     },
     {
       "title": "Cloud Native AI Engineer ( Internship)",
-      "company": "Indian Capital and Investment CBE Ltd",
+      "company": "Indian Capital and Investment",
       "match_score": 85.0,
-      "recommendation": "Strong Match",
+      "recommendation": "Good Match",
       "matching_skills": [
-        "Python",
         "AI",
         "Cloud Computing",
+        "Python",
         "Backend software"
       ],
       "missing_skills": [],
-      "reason": "Direct match for a remote internship combining AI, cloud computing, LLMs, and backend software.",
+      "reason": "Matches remote internship focusing on cloud-native AI and Python backend software.",
       "application_url": "https://in.linkedin.com/jobs/view/4370779440"
     },
     {
       "title": "Cloud Engineer - AI trainer",
       "company": "micro1",
-      "match_score": 75.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Cloud Computing",
         "AI"
       ],
       "missing_skills": [],
-      "reason": "Similar remote cloud AI training role matching profile skills.",
+      "reason": "Matches cloud engineering and AI training interest.",
       "application_url": "https://www.linkedin.com/jobs/view/4354612858"
     },
     {
       "title": "Cloud Engineer - AI trainer",
       "company": "micro1",
-      "match_score": 75.0,
+      "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Cloud Computing",
         "AI"
       ],
       "missing_skills": [],
-      "reason": "EMEA remote cloud AI trainer position fitting candidate profile.",
+      "reason": "Matches remote cloud AI training role.",
       "application_url": "https://www.linkedin.com/jobs/view/4338781857"
+    },
+    {
+      "title": "Aliaa Omran – AI, Data Science & Cloud Computing Trainee",
+      "company": "Wuzzuf Profile",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "AI",
+        "Data Science",
+        "Cloud Computing"
+      ],
+      "missing_skills": [],
+      "reason": "Peer profile reflecting similar training in AI, data science, and cloud computing.",
+      "application_url": "https://wuzzuf.net/me/aliaa-omran-194010a9d9"
+    },
+    {
+      "title": "Hatem Hassan – HCIA-AI Trainee",
+      "company": "Wuzzuf Profile",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "AI/ML/DL algorithms",
+        "Huawei intelligent cloud platforms"
+      ],
+      "missing_skills": [],
+      "reason": "Similar profile alignment to the candidate's Huawei HCIA-AI certification and cloud training.",
+      "application_url": "https://wuzzuf.net/me/hatem-hassan-c4ffb5ec61"
+    },
+    {
+      "title": "Fatma alzhra Ahmed – AI, Data Science and Cloud Computing",
+      "company": "Wuzzuf Profile",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "AI",
+        "Data Science",
+        "Cloud Computing"
+      ],
+      "missing_skills": [],
+      "reason": "Similar training profile in AI, data science, and cloud infrastructure.",
+      "application_url": "https://wuzzuf.net/me/Fatmaalzhra-Ahmed-593d137e66"
+    },
+    {
+      "title": "Lead Solutions Architect – Cloud Sovereignty & AI",
+      "company": "Confidential Government",
+      "match_score": 40.0,
+      "recommendation": "Not Recommended",
+      "matching_skills": [
+        "Cloud",
+        "AI"
+      ],
+      "missing_skills": [
+        "12+ years of relevant experience in solutions architecture"
+      ],
+      "reason": "Requires a minimum of 12 years of architecture experience, highly unsuitable for an intern/junior student.",
+      "application_url": "https://wuzzuf.net/saudi/jobs/p/g/rcr8mgoyflor-lead-solutions-architect-cloud-sovereignty-ai-confidential-government-riyadh-saudi-arabia"
+    },
+    {
+      "title": "Senior AI Engineer",
+      "company": "WUZZUF",
+      "match_score": 50.0,
+      "recommendation": "Weak Match",
+      "matching_skills": [
+        "AI Solutions",
+        "Cloud environments"
+      ],
+      "missing_skills": [
+        "Senior-level mentorship and experience"
+      ],
+      "reason": "Senior role requiring mentoring and code reviews, whereas candidate is an intern/junior.",
+      "application_url": "https://wuzzuf.net/jobs/p/sbfgqgst16xi-senior-ai-engineer-wuzzuf-cairo-egypt"
     },
     {
       "title": "Azure AI Developer - Internship",
       "company": "NOMAD",
-      "match_score": 92.0,
+      "match_score": 95.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "Microsoft Azure",
-        "AI capabilities",
-        "Microsoft ecosystem"
+        "AI Capabilities",
+        "Azure ML"
       ],
       "missing_skills": [],
-      "reason": "Exceptional match given the candidate's explicit hands-on experience with Microsoft Azure, Azure ML, and cloud AI training.",
+      "reason": "Exceptional match given the candidate's hands-on Microsoft Azure cloud training, Azure ML experience, and intern level.",
       "application_url": "https://uk.linkedin.com/jobs/view/4351540990"
     },
     {
@@ -716,139 +1086,230 @@
       "recommendation": "Strong Match",
       "matching_skills": [
         "Microsoft Azure",
-        "Machine Learning on Azure",
-        "Scikit-learn",
-        "Pandas"
+        "Artificial Intelligence",
+        "Machine Learning"
       ],
       "missing_skills": [],
-      "reason": "Strong alignment with Azure AI fundamentals and machine learning principles on Azure.",
+      "reason": "Aligns directly with the candidate's Azure AI knowledge, machine learning fundamentals, and training background.",
       "application_url": "https://za.linkedin.com/jobs/view/4028292961"
     },
     {
       "title": "2027 Intern - Machine Learning Engineer",
       "company": "Adobe",
-      "match_score": 78.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Machine Learning",
-        "Cloud platforms (AWS, Azure, or GCP)"
+        "Cloud platforms",
+        "Python"
       ],
-      "missing_skills": [
-        "US relocation / specific intern timeline"
-      ],
-      "reason": "Matches the candidate's projected graduation year (2027) and ML engineering focus, though location is San Jose, CA.",
+      "missing_skills": [],
+      "reason": "Targeted at 2027 university graduates (candidate graduation year is 2027) with ML and cloud exposure.",
       "application_url": "https://www.linkedin.com/jobs/view/2027-intern-machine-learning-engineer-at-adobe-4460230297"
     },
     {
-      "title": "Azure AI Developer - Internship",
-      "company": "NOMAD",
-      "match_score": 92.0,
-      "recommendation": "Strong Match",
+      "title": "Internship Phd jobs in Seattle",
+      "company": "Microsoft",
+      "match_score": 30.0,
+      "recommendation": "Not Recommended",
+      "matching_skills": [],
+      "missing_skills": [
+        "PhD degree requirement"
+      ],
+      "reason": "Requires PhD candidate status, which does not match a 3rd-year undergraduate student.",
+      "application_url": "https://www.linkedin.com/jobs/internship-phd-jobs-seattle-wa"
+    },
+    {
+      "title": "Microsoft Internship jobs in United States",
+      "company": "Microsoft",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
       "matching_skills": [
-        "Microsoft Azure",
-        "AI integration"
+        "Software Engineering",
+        "AI/ML & LLM"
       ],
       "missing_skills": [],
-      "reason": "Duplicates prior NOMAD listing; strong match for Azure AI capabilities.",
-      "application_url": "https://uk.linkedin.com/jobs/view/4351540990"
+      "reason": "Matches university student internship opportunities at Microsoft for AI/ML and software engineering.",
+      "application_url": "https://www.linkedin.com/jobs/microsoft-internship-jobs"
+    },
+    {
+      "title": "Shabil Rafeek – AI/ML Intern",
+      "company": "Wuzzuf Profile",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Microsoft Azure",
+        "Pandas",
+        "Backend services"
+      ],
+      "missing_skills": [],
+      "reason": "Peer profile sharing similar technical stack in Microsoft Azure and Pandas.",
+      "application_url": "https://wuzzuf.net/me/shabil-rafeek-f338bc0c4e"
+    },
+    {
+      "title": "Aman Ahmed – Artificial Intelligence Intern",
+      "company": "Wuzzuf Profile",
+      "match_score": 88.0,
+      "recommendation": "Strong Match",
+      "matching_skills": [
+        "Microsoft Certified: Azure AI",
+        "Azure tools"
+      ],
+      "missing_skills": [],
+      "reason": "Mirrors the candidate's Azure AI certification and internship background.",
+      "application_url": "https://wuzzuf.net/me/aman-ahmed-e48014c757"
+    },
+    {
+      "title": "Abdelaziz gamal – Machine Learning Engineer",
+      "company": "Upwork",
+      "match_score": 82.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Microsoft Azure",
+        "Prompt engineering",
+        "AI development"
+      ],
+      "missing_skills": [],
+      "reason": "Similar profile focusing on cloud application development on Azure and AI tools.",
+      "application_url": "https://wuzzuf.net/me/abdelaziz-gamal-cf7b299ef7"
     },
     {
       "title": "Generative AI Engineer",
       "company": "Etisalat Egypt",
-      "match_score": 65.0,
+      "match_score": 60.0,
       "recommendation": "Partial Match",
       "matching_skills": [
-        "Microsoft Azure",
+        "Azure",
         "AI/ML technologies"
       ],
       "missing_skills": [
-        "Minimum of 3 years of direct professional experience"
+        "3+ years of direct experience (Role requires 3+ years)"
       ],
-      "reason": "Requires 3+ years of direct experience in AI/ML and software engineering, whereas the candidate is an undergraduate intern.",
+      "reason": "Requires 3+ years of direct experience, whereas candidate is at the intern/junior level.",
       "application_url": "https://wuzzuf.net/jobs/p/akqwplo1gphu-generative-ai-engineer-etisalat-egypt-giza-egypt"
     },
     {
       "title": "Machine Learning Engineer",
       "company": "Siemens Technology and Services Private Limited",
-      "match_score": 70.0,
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
         "Microsoft Azure",
-        "Python",
-        "Software applications for cloud"
+        "Software applications"
       ],
       "missing_skills": [
-        "Mid/Senior level professional software development experience"
+        "Mid/Senior professional experience level"
       ],
-      "reason": "Matches cloud platform experience (Azure), but is targeted at more experienced engineers.",
+      "reason": "Requires professional engineering experience across cloud/IoT platforms beyond current student internship level.",
       "application_url": "https://wuzzuf.net/jobs/p/g/zSpNJfbo3fGG-Machine-Learning-Engineer-Siemens-Technology-and-Services-Private-Limited-Cairo-Egypt"
     },
     {
       "title": "Junior Machine Learning Engineer (Python/Golang)",
       "company": "Experis Singapore",
-      "match_score": 75.0,
-      "recommendation": "Good Match",
-      "matching_skills": [
-        "Python",
-        "Jupyter",
-        "Machine Learning"
-      ],
-      "missing_skills": [
-        "Airflow",
-        "MLflow"
-      ],
-      "reason": "Junior ML engineering role focusing on Python and Jupyter notebooks, matching the candidate's profile well.",
-      "application_url": "https://sg.linkedin.com/jobs/view/3370249589"
-    },
-    {
-      "title": "Junior Machine Learning Engineer (Remote)",
-      "company": "Unknown",
-      "match_score": 78.0,
-      "recommendation": "Good Match",
-      "matching_skills": [
-        "Python",
-        "Machine Learning libraries",
-        "Computer Science degree background"
-      ],
-      "missing_skills": [
-        "Completed Bachelor's degree (currently in progress)"
-      ],
-      "reason": "Matches technical qualifications, though candidate is a 3rd-year student finishing degree requirements.",
-      "application_url": "https://www.linkedin.com/jobs/view/4377304517"
-    },
-    {
-      "title": "AI and Machine Learning Engineer",
-      "company": "Barkotel",
       "match_score": 80.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
-        "Junior Level / Fresh Grad",
-        "Computer vision basics"
+        "Jupyter",
+        "Machine Learning workflow"
+      ],
+      "missing_skills": [
+        "Golang"
+      ],
+      "reason": "Junior ML engineering role matching Python and Jupyter notebook proficiency.",
+      "application_url": "https://sg.linkedin.com/jobs/view/3370249589"
+    },
+    {
+      "title": "Junior Machine Learning Engineer (Remote)",
+      "company": "Not Specified",
+      "match_score": 82.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python",
+        "Machine Learning libraries",
+        "Bachelor's in CS (in progress)"
       ],
       "missing_skills": [],
-      "reason": "Located in Cairo and targeted at junior/fresh graduate levels with Python proficiency.",
+      "reason": "Matches junior qualifications, Python proficiency, and remote work setup.",
+      "application_url": "https://www.linkedin.com/jobs/view/4377304517"
+    },
+    {
+      "title": "empleos de Machine Learning en México",
+      "company": "Not Specified",
+      "match_score": 60.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "missing_skills": [
+        "Mexico location requirement"
+      ],
+      "reason": "Geographically mismatched location (Mexico), though technical profile fits.",
+      "application_url": "https://mx.linkedin.com/jobs/machine-learning-empleos"
+    },
+    {
+      "title": "847 Junior Machine Learning Jobs",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Junior Machine Learning Engineer",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Matches job title and seniority level.",
+      "application_url": "https://www.linkedin.com/jobs/junior-machine-learning-jobs-dallas-fort-worth-metroplex"
+    },
+    {
+      "title": "629 Junior Machine Learning jobs in Canada",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "Machine Learning",
+        "Python",
+        "SQL",
+        "Azure"
+      ],
+      "missing_skills": [
+        "Canada location requirement"
+      ],
+      "reason": "Strong technical skill match (Python, SQL, Azure), but location is Canada while candidate is in Cairo/Remote.",
+      "application_url": "https://ca.linkedin.com/jobs/junior-machine-learning-jobs"
+    },
+    {
+      "title": "AI and Machine Learning Engineer",
+      "company": "Barkotel",
+      "match_score": 82.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Python",
+        "Junior Level / Fresh Grad",
+        "Computer Vision principles"
+      ],
+      "missing_skills": [],
+      "reason": "Junior/fresh grad role in Sheraton, Cairo matching Python and basic computer vision understanding.",
       "application_url": "https://wuzzuf.net/jobs/p/guAMdmjr881f-AI-and-Machine-Learning-Engineer-Barkotel-Cairo-Egypt"
     },
     {
       "title": "AI/ML Python Developer",
       "company": "BrainBox",
-      "match_score": 72.0,
+      "match_score": 75.0,
       "recommendation": "Partial Match",
       "matching_skills": [
         "Python"
       ],
       "missing_skills": [
-        "Mentoring junior engineers (role requires mentoring)",
-        "Relocation to Riyadh"
+        "Mentoring junior engineers (Role asks for someone mentoring juniors)"
       ],
-      "reason": "Requires mentoring junior engineers, which exceeds the candidate's current intern/student level.",
+      "reason": "Role involves mentoring junior engineers, whereas the candidate is a student/intern.",
       "application_url": "https://wuzzuf.net/jobs/p/yOPi6zGlGA0e-AIML-Python-Developer-BrainBox-Riyadh-Saudi-Arabia"
     },
     {
       "title": "Junior Python Developer",
       "company": "RDI",
-      "match_score": 82.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Python",
@@ -856,38 +1317,39 @@
         "Database experience"
       ],
       "missing_skills": [],
-      "reason": "Located in Giza/Cairo, focusing on junior Python development and machine learning algorithms.",
+      "reason": "Located in Dokki, Giza; matches junior Python developer role working on machine learning algorithms.",
       "application_url": "https://wuzzuf.net/jobs/p/xJp7GQsxL0de-Junior-Python-Developer-RDI-Giza-Egypt"
     },
     {
       "title": "AI Engineer",
       "company": "ITGoals",
-      "match_score": 85.0,
+      "match_score": 88.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "Python",
         "Scikit-learn",
-        "TensorFlow / PyTorch familiarity",
-        "Machine Learning"
+        "Machine Learning",
+        "Deep Learning"
       ],
       "missing_skills": [],
-      "reason": "Located in New Cairo, perfectly matching Python, Scikit-learn, and machine learning framework skills.",
+      "reason": "Located in New Cairo, Cairo; requires strong Python and Scikit-learn/TensorFlow/PyTorch experience which matches the candidate's profile.",
       "application_url": "https://wuzzuf.net/jobs/p/obuc0novnoqj-ai-engineer-itgoals-cairo-egypt"
     },
     {
       "title": "Data Scientist And Machine learning Engineer - Applied AI",
       "company": "EpsilonAI",
-      "match_score": 85.0,
+      "match_score": 88.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "Python",
         "Pandas",
         "Scikit-learn",
-        "TensorFlow / PyTorch",
+        "TensorFlow",
+        "PyTorch",
         "SQL"
       ],
       "missing_skills": [],
-      "reason": "Cairo-based role requiring Python, pandas, scikit-learn, and SQL, all of which are core candidate competencies.",
+      "reason": "Matches core data science and machine learning stack in Cairo with proficiency in Python, Pandas, Scikit-learn, and SQL.",
       "application_url": "https://wuzzuf.net/jobs/p/hif824t4axxr-data-scientist-and-machine-learning-engineer-applied-ai-knowledge-sharing-epsilonai-cairo-egypt"
     },
     {
@@ -898,27 +1360,97 @@
       "matching_skills": [
         "C++",
         "Java",
-        "Application Programming",
-        "Problem Solving"
+        "Object-Oriented Programming (OOP)",
+        "Algorithms & Data Structures"
       ],
       "missing_skills": [],
-      "reason": "An outstanding match for a 2-month summer internship enhancing C++/Java applications, directly aligning with the candidate's strong C++ and Java programming background.",
+      "reason": "Ideal 2-month summer internship for enhancing C++/Java applications, directly matching the candidate's core programming languages and academic level.",
       "application_url": "https://tn.linkedin.com/jobs/view/summer-internship-2026-java-c%2B%2B-software-developer-intern-at-stmicroelectronics-4419483022"
+    },
+    {
+      "title": "Java C++ Software Developer jobs in United States",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "C++",
+        "Java"
+      ],
+      "missing_skills": [
+        "US location/work authorization"
+      ],
+      "reason": "Matches language skills (C++, Java), but location is US-based.",
+      "application_url": "https://www.linkedin.com/jobs/java-c%2B%2B-software-developer-jobs"
+    },
+    {
+      "title": "C++ Internship Jobs in United States",
+      "company": "Not Specified",
+      "match_score": 75.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "C++"
+      ],
+      "missing_skills": [
+        "US location/work authorization"
+      ],
+      "reason": "Matches C++ skill set, but located in the United States.",
+      "application_url": "https://www.linkedin.com/jobs/c%2B%2B-internship-jobs"
+    },
+    {
+      "title": "C++ Internship Jobs in Los Angeles Metropolitan Area",
+      "company": "Not Specified",
+      "match_score": 70.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "C++"
+      ],
+      "missing_skills": [
+        "LA location requirement"
+      ],
+      "reason": "Matches C++ skill, but geographically mismatched.",
+      "application_url": "https://www.linkedin.com/jobs/c%2B%2B-internship-jobs-los-angeles-metropolitan-area"
+    },
+    {
+      "title": "C++ Internship jobs in Singapore",
+      "company": "Not Specified",
+      "match_score": 70.0,
+      "recommendation": "Partial Match",
+      "matching_skills": [
+        "C++"
+      ],
+      "missing_skills": [
+        "Singapore location requirement"
+      ],
+      "reason": "Matches C++ skill, but located in Singapore.",
+      "application_url": "https://www.linkedin.com/jobs/c%2B%2B-internship-jobs"
     },
     {
       "title": "C++ Software Engineering Intern",
       "company": "Atomica",
-      "match_score": 92.0,
+      "match_score": 90.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "C++",
         "Algorithms & Data Structures",
-        "Object-Oriented Programming",
-        "Fresh Grad / Intern level"
+        "Object-Oriented Programming (OOP)"
       ],
       "missing_skills": [],
-      "reason": "Located in Cairo, seeking C++ development interns in an R&D team building AI and robotics healthcare solutions, perfectly fitting the candidate's C++ and AI interests.",
+      "reason": "Located in Cairo; targets fresh grads/interns for C++ development in an R&D team building AI and healthcare systems, perfectly matching candidate's C++ and gym/library management system projects.",
       "application_url": "https://wuzzuf.net/internship/Ur90gZRLo4PS-C-Software-Engineering-Intern-Atomica-Cairo-Egypt"
+    },
+    {
+      "title": "Java Developer - Intern (Remote Internship - IT)",
+      "company": "Kreativstorm",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Java",
+        "Object-Oriented Programming (OOP)",
+        "Problem Solving"
+      ],
+      "missing_skills": [],
+      "reason": "Remote Java internship matching the candidate's Java experience and Library Management System project.",
+      "application_url": "https://wuzzuf.net/jobs/p/g/HCrsLYpCkyUu-Java-Developer---Intern-Remote-Internship---IT-Kreativstorm-Dubai-United-Arab-Emirates"
     },
     {
       "title": "C++ Software Engineer ( Internship)",
@@ -927,32 +1459,59 @@
       "recommendation": "Strong Match",
       "matching_skills": [
         "C++",
-        "Object-Oriented Programming",
+        "Object-Oriented Programming (OOP)",
         "Algorithms & Data Structures"
       ],
       "missing_skills": [],
-      "reason": "Cairo/Giza-based C++ software engineering internship requiring strong C++ and computer science fundamentals, matching the candidate's competitive programming and C++ background.",
+      "reason": "Located in Giza/Cairo; seeks world-class C++ development interns for R&D, aligning with candidate's C++ proficiency and C++ gym management system project.",
       "application_url": "https://wuzzuf.net/internship/yHFUynmi0JJY-C-Software-Engineer-Internship-360Imaging-Giza-Egypt"
+    },
+    {
+      "title": "Java Developer Intern - Internship",
+      "company": "AIESEC",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Java",
+        "OOP"
+      ],
+      "missing_skills": [],
+      "reason": "Java developer internship matching the candidate's Java competencies.",
+      "application_url": "https://wuzzuf.net/jobs/p/48990-Java-Developer-Intern---Internship-AIESEC-Kolkata-India"
+    },
+    {
+      "title": "C++ Software Engineer (Internship)",
+      "company": "3Sixty",
+      "match_score": 90.0,
+      "recommendation": "Strong Match",
+      "matching_skills": [
+        "C++",
+        "Algorithms & Data Structures"
+      ],
+      "missing_skills": [],
+      "reason": "Real work experience for fresh grads and entry-level candidates in Giza focusing on C++ development.",
+      "application_url": "https://wuzzuf.net/internship/kclUpAPwDdTu-C-Software-Engineer-Internship-360Imaging-Giza-Egypt"
     },
     {
       "title": "AI & Data Science Internship",
       "company": "Refonte Learning",
-      "match_score": 88.0,
+      "match_score": 90.0,
       "recommendation": "Strong Match",
       "matching_skills": [
-        "AI",
+        "Artificial Intelligence",
         "Data Science",
         "Cloud Technologies",
+        "Multi Cloud AI Infrastructure",
         "Generative AI / LLMs"
       ],
       "missing_skills": [],
-      "reason": "MENA-focused internship bridging AI, data science, DevOps, and cloud technologies, matching the candidate's exact training trajectory.",
+      "reason": "Intensive initiative in MENA converging AI, data science, and cloud technologies, perfectly matching the candidate's training track and career interests.",
       "application_url": "https://www.linkedin.com/jobs/view/4021240436"
     },
     {
       "title": "Intern - Data Science, ML",
-      "company": "talabat",
-      "match_score": 85.0,
+      "company": "talatal",
+      "match_score": 88.0,
       "recommendation": "Strong Match",
       "matching_skills": [
         "Data Science",
@@ -960,13 +1519,13 @@
         "Python"
       ],
       "missing_skills": [],
-      "reason": "Cairo-based Data Science & ML internship at a major regional tech company, aligning perfectly with the candidate's profile.",
+      "reason": "Located in Maadi, Cairo; matches data science and machine learning internship criteria for students.",
       "application_url": "https://eg.linkedin.com/jobs/view/4273223745"
     },
     {
-      "title": "Data Scientist - Summer Internship Program",
+      "title": "Data Scientist - Summer Internship Program 2025",
       "company": "Tagaddod",
-      "match_score": 82.0,
+      "match_score": 85.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Data Science",
@@ -974,37 +1533,107 @@
         "Machine Learning"
       ],
       "missing_skills": [],
-      "reason": "Cairo-based summer internship program for aspiring data scientists and ML practitioners.",
+      "reason": "Summer internship in Cairo for aspiring data scientists.",
       "application_url": "https://eg.linkedin.com/jobs/view/4248033085"
     },
     {
       "title": "Data Scientist Summer Internship",
       "company": "Ericsson",
+      "match_score": 88.0,
+      "recommendation": "Strong Match",
+      "matching_skills": [
+        "Data Science",
+        "Python",
+        "Machine Learning & AI"
+      ],
+      "missing_skills": [],
+      "reason": "Located in Smart Village, Egypt; excellent summer internship opportunity for a Computer Science student focusing on data science.",
+      "application_url": "https://www.linkedin.com/jobs/view/4247334918"
+    },
+    {
+      "title": "Data Science Intern Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Data Science",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "List of data science intern vacancies in Egypt matching student status.",
+      "application_url": "https://eg.linkedin.com/jobs/data-science-intern-jobs"
+    },
+    {
+      "title": "Omama Jalal – AI Data Science Intern",
+      "company": "Microsoft",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "AI",
+        "Data Science",
+        "Microsoft"
+      ],
+      "missing_skills": [],
+      "reason": "Peer profile in Egypt reflecting an AI Data Science internship at Microsoft.",
+      "application_url": "https://wuzzuf.net/me/omama-jalal-48d5cb4d00"
+    },
+    {
+      "title": "AI & Data",
+      "company": "Global Brands",
+      "match_score": 85.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "Matches final-year/student internship criteria in Cairo for AI and ML technologies.",
+      "application_url": "https://wuzzuf.net/internship/tnp3jkmtfh2i-ai-data-global-brands-cairo-egypt"
+    },
+    {
+      "title": "2,335 Data Scientist Machine Learning Generative AI Jobs in Egypt",
+      "company": "Not Specified",
       "match_score": 82.0,
       "recommendation": "Good Match",
       "matching_skills": [
         "Data Science",
-        "Python",
-        "Analytics"
+        "Machine Learning",
+        "Generative AI"
       ],
       "missing_skills": [],
-      "reason": "Smart Village, Egypt based summer internship matching the candidate's data science and engineering background.",
-      "application_url": "https://www.linkedin.com/jobs/view/4247334918"
+      "reason": "Broad category matching candidate's core expertise in data science, machine learning, and generative AI in Egypt.",
+      "application_url": "https://wuzzuf.net/a/Data-Scientist-Machine-Learning-Generative-AI-Jobs-in-Egypt"
     },
     {
       "title": "Artificial Intelligence Engineer internship",
       "company": "Procrew",
-      "match_score": 80.0,
-      "recommendation": "Good Match",
+      "match_score": 88.0,
+      "recommendation": "Strong Match",
       "matching_skills": [
         "Artificial Intelligence",
         "Deep Learning",
         "NLP",
-        "Chatbots"
+        "Chatbots",
+        "Python"
       ],
       "missing_skills": [],
-      "reason": "Internship focused on building AI programs, deep learning, NLP, and chatbots to stimulate business growth.",
+      "reason": "Internship opportunity for developing AI programs, deep learning, NLP, and chatbots to stimulate business growth.",
       "application_url": "https://wuzzuf.net/internship/DFVk6kRi98GZ-Artificial-Intelligence-Engineer-internship-Procrew-Alexandria-Egypt"
+    },
+    {
+      "title": "Junior Artificial Intelligence AI Engineer Jobs in Egypt",
+      "company": "Not Specified",
+      "match_score": 80.0,
+      "recommendation": "Good Match",
+      "matching_skills": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Python"
+      ],
+      "missing_skills": [],
+      "reason": "General job search listing for Junior AI engineers in Egypt.",
+      "application_url": "https://wuzzuf.net/a/Junior-Artificial-Intelligence-AI-Engineer-Jobs-in-Egypt?start=152"
     }
   ]
 }

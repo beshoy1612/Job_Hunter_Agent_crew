@@ -1,6 +1,6 @@
 from crewai import tools,Crew,Agent,Task,LLM,Process
 from crewai.project import CrewBase,agent,task,crew
-from Tools import telegram_notification_tool
+from Tools import telegram_notification_tool,whatsapp_notification_tool
 from Scheme import JobFitOutput,NotificationOutput
 from dotenv import load_dotenv
 import os
@@ -31,7 +31,7 @@ class Decision_Crew:
     def notification_agent(self)->Agent:
         return Agent(
             config= self.agents_config["notification_agent"],
-            tools= [telegram_notification_tool],
+            tools= [telegram_notification_tool,whatsapp_notification_tool],
             llm= llm,
             verbose= True
         )

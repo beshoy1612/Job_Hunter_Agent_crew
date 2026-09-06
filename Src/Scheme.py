@@ -93,16 +93,30 @@ class JobFitOutput(BaseModel):
 
 
 
-class JobNotification(BaseModel):
-    job_title: str
-    company: str
-    match_score: float
-    matching_skills: List[str]
-    reason: str
-    application_url: str
+class NotificationDeliveryStatus(BaseModel):
+
+    telegram_sent: bool = Field(...,description="Whether the job notification was successfully sent through Telegram.")
+    email_sent: bool = Field(...,description="Whether the job notification was successfully sent through Email.")
+    whatsapp_sent: bool = Field(...,description="Whether the job notification was successfully sent through WhatsApp Business.")
+
+
+class NotificationJob(BaseModel):
+
+    job_title: str = Field(...,description="The title of the job.")
+
+    company_name: str = Field(...,description="The company offering the job.")
+
+    location: str = Field(...,description="The job location.")
+
+    match_score: float = Field(...,description="The job match score calculated by the Job Matcher Agent.")
+
+    recommendation: str = Field(...,description="The recommendation assigned to the job by the Job Matcher Agent.")
+
+    job_url: str = Field(...,description="The original URL of the job posting.")
+
+    delivery_status: NotificationDeliveryStatus = Field(...,description="The notification delivery status for each communication channel.")
 
 
 class NotificationOutput(BaseModel):
-    notifications: List[JobNotification] = Field(
-        default_factory=list
-    )   
+
+    notifications: List[NotificationJob] = Field(..., description="A list of all qualifying jobs that were processed for notification.")

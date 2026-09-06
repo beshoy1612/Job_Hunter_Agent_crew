@@ -38,12 +38,12 @@ def run_decision():
     inputs = {
         "candidate_profile": candidate_profile,
         "jobs": jobs,
-        "score":80,
+        "score":90,
         "recommendation":"Good Match",
-        "technical_skills_weight": 80,
-        "experience_level_weight": 70,
-        "job_responsibilities_weight": 70,
-        "career_relevance_weight": 70,
+        "technical_skills_weight": 90,
+        "experience_level_weight": 90,
+        "job_responsibilities_weight": 90,
+        "career_relevance_weight": 90,
         "location_work_mode_weight": 5
     }
     result = Decision_Crew().crew().kickoff(inputs=inputs)

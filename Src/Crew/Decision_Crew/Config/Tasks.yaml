@@ -142,30 +142,59 @@ notification_task:
   description: >
     Receive the job matching results from the previous Job Matching Task.
 
-    For every job:
+    Review every job and determine whether it qualifies for notification.
 
-    1. Check the match_score.
-    2. Check the recommendation.
-    3. Only select jobs where:
-       - match_score >= {score}
-       - recommendation == {recommendation}
+    A job qualifies only when:
 
-    Ignore all other jobs.
+    - match_score >= {score}
+    - recommendation == "{recommendation}"
 
-    For every selected job, create a concise Telegram notification.
+    Ignore all jobs that do not meet both criteria.
 
-    After preparing the notifications, use the
-    telegram_notification_tool to send each selected job
-    to the user's Telegram account.
+    For every qualifying job:
 
-    Do not finish the task without sending the selected
-    notifications using the Telegram tool.
+    1. Extract only the following information from the Job Matching results:
+       - job title
+       - company name
+       - location
+       - match score
+       - recommendation
+       - job URL
 
-    Use only information provided by the Job Matcher.
-    Never invent or modify job information.
+    2. Create a clear and concise notification.
+
+    3. Preserve the original job URL exactly as provided.
+
+    4. Send the notification through BOTH available notification channels:
+       - telegram_notification_tool
+       - whatsapp_notification_tool
+
+    5. The same notification content must be sent to both channels.
+
+    6. After calling each notification tool, inspect its returned result
+       and record the actual delivery status.
+
+    7. Do not report a notification as successfully delivered unless
+       the notification tool confirms that the API accepted the message.
+
+    Do not send notifications for jobs that do not meet both criteria.
+
+    Use only information provided by the previous Job Matching Task.
+
+    Never invent, modify, or fabricate:
+    - job title
+    - company name
+    - location
+    - match score
+    - recommendation
+    - job URL
+
+    Do not finish the task until every qualifying job has been processed
+    through both notification channels.
 
   expected_output: >
-    A structured NotificationOutput containing all selected jobs
-    after sending their notifications.
+    A structured NotificationOutput containing every qualifying job,
+    the original job URL, and the delivery status returned by both
+    Telegram and WhatsApp notification tools.
 
   agent: notification_agent
